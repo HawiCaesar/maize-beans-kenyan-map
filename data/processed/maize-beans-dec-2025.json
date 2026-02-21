@@ -1,0 +1,311 @@
+{
+  "meta": {
+    "source": "Kenya-Leading-Economic-Indicators-December-2025.pdf",
+    "period": "2025-12",
+    "units": {
+      "retail_price": "KES"
+    },
+    "notes": [
+      "County retail_price values are means of extracted market prices for the selected month."
+    ]
+  },
+  "commodities": {
+    "maize": [
+      {
+        "county": "Baringo",
+        "metrics": {
+          "retail_price": 60.5
+        },
+        "market_count": 2
+      },
+      {
+        "county": "Bomet",
+        "metrics": {
+          "retail_price": 61.5
+        },
+        "market_count": 3
+      },
+      {
+        "county": "Bungoma",
+        "metrics": {
+          "retail_price": 57.5
+        },
+        "market_count": 2
+      },
+      {
+        "county": "Busia",
+        "metrics": {
+          "retail_price": 58.5
+        },
+        "market_count": 2
+      },
+      {
+        "county": "Embu",
+        "metrics": {
+          "retail_price": 61.8
+        },
+        "market_count": 3
+      },
+      {
+        "county": "Garissa",
+        "metrics": {
+          "retail_price": 100.0
+        },
+        "market_count": 1
+      },
+      {
+        "county": "Homa Bay",
+        "metrics": {
+          "retail_price": 56.2
+        },
+        "market_count": 1
+      },
+      {
+        "county": "Isiolo",
+        "metrics": {
+          "retail_price": 60.0
+        },
+        "market_count": 1
+      },
+      {
+        "county": "Kakamega",
+        "metrics": {
+          "retail_price": 60.5
+        },
+        "market_count": 2
+      },
+      {
+        "county": "Kiambu",
+        "metrics": {
+          "retail_price": 61.05
+        },
+        "market_count": 2
+      },
+      {
+        "county": "Kilifi",
+        "metrics": {
+          "retail_price": 67.0
+        },
+        "market_count": 1
+      },
+      {
+        "county": "Kirinyaga",
+        "metrics": {
+          "retail_price": 57.5
+        },
+        "market_count": 2
+      },
+      {
+        "county": "Kisii",
+        "metrics": {
+          "retail_price": 56.2
+        },
+        "market_count": 1
+      },
+      {
+        "county": "Kisumu",
+        "metrics": {
+          "retail_price": 57.0
+        },
+        "market_count": 3
+      },
+      {
+        "county": "Kitui",
+        "metrics": {
+          "retail_price": 50.0
+        },
+        "market_count": 1
+      },
+      {
+        "county": "Kwale",
+        "metrics": {
+          "retail_price": 70.0
+        },
+        "market_count": 1
+      },
+      {
+        "county": "Laikipia",
+        "metrics": {
+          "retail_price": 70.0
+        },
+        "market_count": 1
+      },
+      {
+        "county": "Lamu",
+        "metrics": {
+          "retail_price": 101.0
+        },
+        "market_count": 1
+      },
+      {
+        "county": "Machakos",
+        "metrics": {
+          "retail_price": 60.0
+        },
+        "market_count": 1
+      },
+      {
+        "county": "Makueni",
+        "metrics": {
+          "retail_price": 57.0
+        },
+        "market_count": 1
+      },
+      {
+        "county": "Mandera",
+        "metrics": {
+          "retail_price": 86.0
+        },
+        "market_count": 1
+      },
+      {
+        "county": "Marsabit",
+        "metrics": {
+          "retail_price": 60.0
+        },
+        "market_count": 1
+      },
+      {
+        "county": "Meru",
+        "metrics": {
+          "retail_price": 64.35
+        },
+        "market_count": 4
+      },
+      {
+        "county": "Migori",
+        "metrics": {
+          "retail_price": 54.4
+        },
+        "market_count": 1
+      },
+      {
+        "county": "Mombasa",
+        "metrics": {
+          "retail_price": 66.67
+        },
+        "market_count": 3
+      },
+      {
+        "county": "Murang'a",
+        "metrics": {
+          "retail_price": 56.2
+        },
+        "market_count": 4
+      },
+      {
+        "county": "Nairobi",
+        "metrics": {
+          "retail_price": 70.58
+        },
+        "market_count": 4
+      },
+      {
+        "county": "Nakuru",
+        "metrics": {
+          "retail_price": 58.67
+        },
+        "market_count": 3
+      },
+      {
+        "county": "Nandi",
+        "metrics": {
+          "retail_price": 61.9
+        },
+        "market_count": 1
+      },
+      {
+        "county": "Nyamira",
+        "metrics": {
+          "retail_price": 55.0
+        },
+        "market_count": 1
+      },
+      {
+        "county": "Nyandarua",
+        "metrics": {
+          "retail_price": 66.85
+        },
+        "market_count": 2
+      },
+      {
+        "county": "Nyeri",
+        "metrics": {
+          "retail_price": 62.25
+        },
+        "market_count": 2
+      },
+      {
+        "county": "Siaya",
+        "metrics": {
+          "retail_price": 55.47
+        },
+        "market_count": 3
+      },
+      {
+        "county": "Taita Taveta",
+        "metrics": {
+          "retail_price": 50.0
+        },
+        "market_count": 1
+      },
+      {
+        "county": "Tana River",
+        "metrics": {
+          "retail_price": 66.0
+        },
+        "market_count": 1
+      },
+      {
+        "county": "Tharaka-Nithi",
+        "metrics": {
+          "retail_price": 54.67
+        },
+        "market_count": 4
+      },
+      {
+        "county": "Trans Nzoia",
+        "metrics": {
+          "retail_price": 60.83
+        },
+        "market_count": 3
+      },
+      {
+        "county": "Turkana",
+        "metrics": {
+          "retail_price": 60.0
+        },
+        "market_count": 1
+      },
+      {
+        "county": "Uasin Gishu",
+        "metrics": {
+          "retail_price": 60.0
+        },
+        "market_count": 2
+      },
+      {
+        "county": "Vihiga",
+        "metrics": {
+          "retail_price": 57.3
+        },
+        "market_count": 1
+      },
+      {
+        "county": "Wajir",
+        "metrics": {
+          "retail_price": 74.0
+        },
+        "market_count": 1
+      },
+      {
+        "county": "West Pokot",
+        "metrics": {
+          "retail_price": 55.0
+        },
+        "market_count": 1
+      }
+    ],
+    "beans": []
+  }
+}

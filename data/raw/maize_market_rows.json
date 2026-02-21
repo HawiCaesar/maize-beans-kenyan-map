@@ -1,0 +1,387 @@
+[
+  {
+    "county": "Mombasa",
+    "market": "Mackinon",
+    "retail_price": 80.0
+  },
+  {
+    "county": "Mombasa",
+    "market": "Sega",
+    "retail_price": 70.0
+  },
+  {
+    "county": "Mombasa",
+    "market": "Kongowea",
+    "retail_price": 50.0
+  },
+  {
+    "county": "Kwale",
+    "market": "Kwale",
+    "retail_price": 70.0
+  },
+  {
+    "county": "Kilifi",
+    "market": "Kibauni Kilifi",
+    "retail_price": 67.0
+  },
+  {
+    "county": "Tana River",
+    "market": "Hola",
+    "retail_price": 66.0
+  },
+  {
+    "county": "Lamu",
+    "market": "Mkunguni",
+    "retail_price": 101.0
+  },
+  {
+    "county": "Taita Taveta",
+    "market": "Voi",
+    "retail_price": 50.0
+  },
+  {
+    "county": "Garissa",
+    "market": "Garissa Town",
+    "retail_price": 100.0
+  },
+  {
+    "county": "Wajir",
+    "market": "Wajir Town",
+    "retail_price": 74.0
+  },
+  {
+    "county": "Mandera",
+    "market": "Mandera Town",
+    "retail_price": 86.0
+  },
+  {
+    "county": "Marsabit",
+    "market": "Marsabit Town",
+    "retail_price": 60.0
+  },
+  {
+    "county": "Isiolo",
+    "market": "Isiolo Town",
+    "retail_price": 60.0
+  },
+  {
+    "county": "Meru",
+    "market": "Kianjai",
+    "retail_price": 60.5
+  },
+  {
+    "county": "Meru",
+    "market": "Gakoromere",
+    "retail_price": 64.0
+  },
+  {
+    "county": "Meru",
+    "market": "Runyenjes",
+    "retail_price": 61.9
+  },
+  {
+    "county": "Meru",
+    "market": "Embu Town",
+    "retail_price": 71.0
+  },
+  {
+    "county": "Embu",
+    "market": "Iciara",
+    "retail_price": 57.1
+  },
+  {
+    "county": "Embu",
+    "market": "Kiritiri",
+    "retail_price": 57.0
+  },
+  {
+    "county": "Embu",
+    "market": "Siakago",
+    "retail_price": 71.3
+  },
+  {
+    "county": "Kitui",
+    "market": "Kalundu",
+    "retail_price": 50.0
+  },
+  {
+    "county": "Machakos",
+    "market": "Machakos Town",
+    "retail_price": 60.0
+  },
+  {
+    "county": "Makueni",
+    "market": "Wote",
+    "retail_price": 57.0
+  },
+  {
+    "county": "Nyandarua",
+    "market": "Ol Kalou",
+    "retail_price": 75.0
+  },
+  {
+    "county": "Nyandarua",
+    "market": "Nyeri",
+    "retail_price": 58.7
+  },
+  {
+    "county": "Nyeri",
+    "market": "Karatina",
+    "retail_price": 58.5
+  },
+  {
+    "county": "Nyeri",
+    "market": "Kutus",
+    "retail_price": 66.0
+  },
+  {
+    "county": "Kirinyaga",
+    "market": "Keruogya",
+    "retail_price": 65.0
+  },
+  {
+    "county": "Kirinyaga",
+    "market": "Muthithi",
+    "retail_price": 50.0
+  },
+  {
+    "county": "Murang'a",
+    "market": "Makuyu",
+    "retail_price": 53.3
+  },
+  {
+    "county": "Murang'a",
+    "market": "Kiriaini",
+    "retail_price": 50.0
+  },
+  {
+    "county": "Murang'a",
+    "market": "Kiambu",
+    "retail_price": 51.5
+  },
+  {
+    "county": "Murang'a",
+    "market": "Thika",
+    "retail_price": 70.0
+  },
+  {
+    "county": "Kiambu",
+    "market": "Githurai",
+    "retail_price": 62.1
+  },
+  {
+    "county": "Kiambu",
+    "market": "Gatundu",
+    "retail_price": 60.0
+  },
+  {
+    "county": "Turkana",
+    "market": "Lodwar",
+    "retail_price": 60.0
+  },
+  {
+    "county": "West Pokot",
+    "market": "Makutano",
+    "retail_price": 55.0
+  },
+  {
+    "county": "Trans Nzoia",
+    "market": "Kitale",
+    "retail_price": 64.0
+  },
+  {
+    "county": "Trans Nzoia",
+    "market": "Eldoret",
+    "retail_price": 60.0
+  },
+  {
+    "county": "Trans Nzoia",
+    "market": "Burn Forest",
+    "retail_price": 58.5
+  },
+  {
+    "county": "Uasin Gishu",
+    "market": "Turbo",
+    "retail_price": 60.0
+  },
+  {
+    "county": "Uasin Gishu",
+    "market": "Kipkaren",
+    "retail_price": 60.0
+  },
+  {
+    "county": "Nandi",
+    "market": "Kapsabet",
+    "retail_price": 61.9
+  },
+  {
+    "county": "Baringo",
+    "market": "Kabarnet",
+    "retail_price": 51.0
+  },
+  {
+    "county": "Baringo",
+    "market": "Nanyuki",
+    "retail_price": 70.0
+  },
+  {
+    "county": "Laikipia",
+    "market": "Nyahururu",
+    "retail_price": 70.0
+  },
+  {
+    "county": "Nakuru",
+    "market": "Nakuru Town",
+    "retail_price": 56.0
+  },
+  {
+    "county": "Nakuru",
+    "market": "Kimulot",
+    "retail_price": 59.0
+  },
+  {
+    "county": "Nakuru",
+    "market": "Sotik",
+    "retail_price": 61.0
+  },
+  {
+    "county": "Bomet",
+    "market": "Bomet",
+    "retail_price": 62.5
+  },
+  {
+    "county": "Bomet",
+    "market": "Mulot",
+    "retail_price": 64.0
+  },
+  {
+    "county": "Bomet",
+    "market": "Butere",
+    "retail_price": 58.0
+  },
+  {
+    "county": "Kakamega",
+    "market": "Kakamega",
+    "retail_price": 60.0
+  },
+  {
+    "county": "Kakamega",
+    "market": "Mumias",
+    "retail_price": 61.0
+  },
+  {
+    "county": "Vihiga",
+    "market": "Mbale",
+    "retail_price": 57.3
+  },
+  {
+    "county": "Bungoma",
+    "market": "Bungoma Town",
+    "retail_price": 60.0
+  },
+  {
+    "county": "Bungoma",
+    "market": "Bumala",
+    "retail_price": 55.0
+  },
+  {
+    "county": "Busia",
+    "market": "Busia Town",
+    "retail_price": 57.0
+  },
+  {
+    "county": "Busia",
+    "market": "Siaya",
+    "retail_price": 60.0
+  },
+  {
+    "county": "Siaya",
+    "market": "Ngiya",
+    "retail_price": 55.0
+  },
+  {
+    "county": "Siaya",
+    "market": "Kibuye",
+    "retail_price": 53.2
+  },
+  {
+    "county": "Siaya",
+    "market": "Ahero",
+    "retail_price": 58.2
+  },
+  {
+    "county": "Kisumu",
+    "market": "Kiboswa",
+    "retail_price": 55.4
+  },
+  {
+    "county": "Kisumu",
+    "market": "Sondu",
+    "retail_price": 60.5
+  },
+  {
+    "county": "Kisumu",
+    "market": "Homabay",
+    "retail_price": 55.1
+  },
+  {
+    "county": "Homa Bay",
+    "market": "Soko Mjinga",
+    "retail_price": 56.2
+  },
+  {
+    "county": "Migori",
+    "market": "Migori",
+    "retail_price": 54.4
+  },
+  {
+    "county": "Kisii",
+    "market": "Daraja Mbili",
+    "retail_price": 56.2
+  },
+  {
+    "county": "Nyamira",
+    "market": "Nyabite",
+    "retail_price": 55.0
+  },
+  {
+    "county": "Tharaka-Nithi",
+    "market": "Chuka Town",
+    "retail_price": 62.2
+  },
+  {
+    "county": "Tharaka-Nithi",
+    "market": "Kawangware",
+    "retail_price": 52.5
+  },
+  {
+    "county": "Tharaka-Nithi",
+    "market": "Burma",
+    "retail_price": 45.6
+  },
+  {
+    "county": "Tharaka-Nithi",
+    "market": "Gikomba",
+    "retail_price": 58.4
+  },
+  {
+    "county": "Nairobi",
+    "market": "Kangemi",
+    "retail_price": 90.0
+  },
+  {
+    "county": "Nairobi",
+    "market": "Korokocho",
+    "retail_price": 65.0
+  },
+  {
+    "county": "Nairobi",
+    "market": "Toi",
+    "retail_price": 57.3
+  },
+  {
+    "county": "Nairobi",
+    "market": "Kayole",
+    "retail_price": 70.0
+  }
+]
